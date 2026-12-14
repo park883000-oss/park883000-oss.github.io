@@ -84,7 +84,7 @@
         "openingHoursSpecification": [
           {
             "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "dayOfWeek": ["Monday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
             "opens": "09:00",
             "closes": "19:00"
           }
@@ -119,10 +119,10 @@
           },
           {
             "@type": "Question",
-            "name": "수요일에 방문하면 어디로 가야 하나요?",
+            "name": "화요일이나 수요일에 방문하면 어디로 가야 하나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "대부도손칼국수는 매주 수요일 정기휴무이며, 바로 옆 자매 매장인 대부면집은 연중무휴로 매일 아침 9시부터 정상 영업합니다."
+              "text": "대부면집은 매주 화요일, 대부도손칼국수는 매주 수요일이 정기휴무입니다. 두 매장이 하루씩 교대로 쉬기 때문에 화요일에는 대부도손칼국수(10:00~19:40)가, 수요일에는 대부면집(09:00~19:00)이 문을 엽니다. 그래서 명절 당일 하루만 빼고 1년 364일 언제 오셔도 두 매장 중 한 곳에서는 바지락칼국수를 드실 수 있습니다."
             }
           }
         ]
@@ -235,6 +235,113 @@
       border: 1px solid var(--border);
       padding: 5px 11px;
       border-radius: 999px;
+    }
+
+    /* 휴무일 안내 배너 */
+    .hours-banner {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, var(--accent-soft) 0%, var(--surface) 46%, var(--sea-soft) 100%);
+      border: 1.5px solid color-mix(in srgb, var(--accent) 32%, var(--border));
+      border-radius: var(--radius);
+      padding: 18px 18px 16px;
+      margin: 2px 0 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .hb-top {
+      display: flex;
+      gap: 11px;
+      align-items: flex-start;
+    }
+
+    .hb-icon {
+      flex: 0 0 auto;
+      width: 42px;
+      height: 42px;
+      font-size: 24px;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 13px;
+      background: var(--surface);
+      box-shadow: 0 3px 10px rgba(31, 27, 22, 0.08);
+    }
+
+    .hb-kicker {
+      margin: 0 0 3px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+    }
+
+    .hb-title {
+      margin: 0;
+      font-family: 'Hahmlet', serif;
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1.42;
+      letter-spacing: -0.01em;
+      word-break: keep-all;
+    }
+
+    .hb-title em {
+      font-style: normal;
+      color: var(--accent);
+      background: linear-gradient(transparent 64%, color-mix(in srgb, var(--accent) 24%, transparent) 64%);
+      padding: 0 1px;
+    }
+
+    .hb-days {
+      list-style: none;
+      margin: 13px 0 0;
+      padding: 0;
+      display: grid;
+      gap: 8px;
+    }
+
+    .hb-days li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: color-mix(in srgb, var(--surface) 90%, transparent);
+      border: 1px solid color-mix(in srgb, var(--border) 85%, transparent);
+      border-radius: 12px;
+      padding: 9px 11px;
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: var(--ink);
+    }
+
+    .hb-day {
+      flex: 0 0 auto;
+      margin-top: 1px;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--sea);
+      color: var(--surface);
+    }
+
+    .hb-days li:first-child .hb-day {
+      background: var(--accent);
+    }
+
+    .hb-arrow {
+      color: var(--ink-muted);
+      font-weight: 700;
+      padding: 0 2px;
+    }
+
+    .hb-foot {
+      margin: 11px 0 0;
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--ink-muted);
+      word-break: keep-all;
     }
 
     /* Sticky jump nav */
@@ -868,8 +975,31 @@
         <span class="badge">🍜 직접 뽑는 수제면</span>
         <span class="badge">🍶 동동주 무료 셀프 서비스</span>
         <span class="badge">🚗 대선로 79·81 넉넉한 주차</span>
+        <span class="badge">🗓️ 명절 하루 빼고 1년 364일 영업</span>
       </div>
     </header>
+
+    <!-- 휴무일 안내 배너 -->
+    <section class="hours-banner" aria-label="두 매장 휴무일 안내">
+      <div class="hb-top">
+        <span class="hb-icon" aria-hidden="true">📅</span>
+        <div>
+          <p class="hb-kicker">헛걸음 없이 오세요</p>
+          <h2 class="hb-title">명절 당일 하루 빼고 <em>1년 364일</em> 언제나 문 열려 있어요!</h2>
+        </div>
+      </div>
+      <ul class="hb-days">
+        <li>
+          <span class="hb-day">화요일</span>
+          <span>대부면집 정기휴무 <span class="hb-arrow">→</span> 바로 옆 <strong>대부도손칼국수</strong> 정상 영업!</span>
+        </li>
+        <li>
+          <span class="hb-day">수요일</span>
+          <span>대부도손칼국수 정기휴무 <span class="hb-arrow">→</span> 바로 옆 <strong>대부면집</strong> 정상 영업!</span>
+        </li>
+      </ul>
+      <p class="hb-foot">대부도 오셨다가 헛걸음하실 걱정 없이, 화·수요일에도 뜨끈한 칼국수 드실 수 있습니다.</p>
+    </section>
 
     <nav class="jump-nav" aria-label="바로가기">
       <div class="jump-list">
@@ -912,11 +1042,12 @@
           <p>20년 넘게 단골들의 사랑을 받아온 찐 노포! 껍질 깐 바지락 살과 청호박이 빚어낸 깊은 국물, 바삭한 해물파전에 시원한 무료 동동주를 즐기실 수 있어요.</p>
         </div>
         <div class="mini-summary">
-          <h3>대부면집 대부도본점 <span class="tag sea">자가제면 · 연중무휴</span></h3>
-          <p>대선로 79 (바로 옆집) · <strong>09:00 ~ 19:00</strong></p>
-          <p>직접 뽑는 수제 생면 전문점! 수요일에도 쉬지 않고 아침 9시 일찍 오픈해요. 명품바칼, 들깨칼국수, 사전예약 바지락비빔밥, 계절 서리태 콩국수를 맛보실 수 있어요.</p>
+          <h3>대부면집 대부도본점 <span class="tag sea">자가제면 · 화요일 휴무</span></h3>
+          <p>대선로 79 (바로 옆집) · <strong>09:00 ~ 19:00</strong> (매주 화요일 휴무)</p>
+          <p>직접 뽑는 수제 생면 전문점! 매주 화요일만 쉬고 아침 9시 일찍 오픈해요. 명품바칼, 들깨칼국수, 사전예약 바지락비빔밥, 계절 서리태 콩국수를 맛보실 수 있어요.</p>
         </div>
       </div>
+      <p class="compare-note" style="margin:14px 0 0;font-size:13.5px;color:var(--ink-muted);line-height:1.55;word-break:keep-all;">🥢 <strong style="color:var(--ink);">화요일엔 대부도손칼국수, 수요일엔 대부면집</strong>이 문을 열어요. 명절 당일 하루만 빼고 <strong style="color:var(--accent);">1년 364일</strong> 언제 오셔도 드실 수 있어요!</p>
     </section>
 
     <!-- Stores details -->
@@ -1007,7 +1138,7 @@
           <div class="info-list">
             <div class="info-row">
               <span class="info-label">영업시간</span>
-              <span class="info-val">매일 09:00 ~ 19:00 (연중무휴 · 아침 식사 가능)</span>
+              <span class="info-val">09:00 ~ 19:00 <span class="closed-note">· 매주 화요일 휴무</span> (아침 식사 가능)</span>
             </div>
             <div class="info-row">
               <span class="info-label">전화번호</span>
@@ -1169,9 +1300,9 @@
           </p>
         </details>
         <details style="background:var(--surface-soft);padding:13px 15px;border-radius:12px;font-size:14px;cursor:pointer;">
-          <summary style="font-weight:700;color:var(--ink);">Q. 수요일에 방문하면 어디로 가야 하나요?</summary>
+          <summary style="font-weight:700;color:var(--ink);">Q. 화요일·수요일에 방문하면 어디로 가야 하나요?</summary>
           <p style="margin:8px 0 0;color:var(--ink-muted);line-height:1.55;">
-            대부도손칼국수는 매주 수요일 정기휴무이지만, <strong>바로 옆 대부면집은 연중무휴로 매일 아침 9시부터 저녁 7시까지 정상 영업</strong>합니다. 수요일에도 대부면집에서 맛있는 수제 생면 칼국수를 드실 수 있어요.
+            대부면집은 <strong>매주 화요일</strong>, 대부도손칼국수는 <strong>매주 수요일</strong>이 정기휴무입니다. 두 매장이 하루씩 교대로 쉬기 때문에 <strong>화요일엔 대부도손칼국수(10:00~19:40), 수요일엔 대부면집(09:00~19:00)</strong>이 문을 엽니다. 명절 당일 하루만 빼고 <strong>1년 364일 언제 오셔도</strong> 두 매장 중 한 곳에서 맛있는 바지락칼국수를 드실 수 있어요.
           </p>
         </details>
       </div>
