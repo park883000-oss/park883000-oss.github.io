@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>대부도손칼국수 · 대부면집 | 20년 전통 안산시 향토음식 바지락칼국수</title>
-  <meta name="description" content="20년 넘게 대를 이어 온 안산시 지정 향토음식 대부도 바지락칼국수! 껍질 깐 순살 바지락, 청호박 육수, 자가제면 수제면, 바삭한 해물파전, 무료 동동주 셀프 서비스. 대선로 79·81 주차 완비." />
-  <meta name="keywords" content="대부도손칼국수, 대부면집, 대부도 맛집, 대부도 칼국수 맛집, 깐바지락 칼국수, 안산시 향토음식, 방아머리 맛집, 대부도 동동주 무료" />
+  <meta name="description" content="20년 넘게 대를 이어 온 안산시 지정 향토음식 대부도 바지락칼국수! 껍질 깐 순살 바지락, 청호박 육수, 자가제면 수제면, 바삭한 해물파전, 무료 동동주 셀프 서비스. 대선로 79·81 주차 완비. 차로 8분 구봉도 해솔길·낙조전망대·해변 카페 노을 코스까지." />
+  <meta name="keywords" content="대부도손칼국수, 대부면집, 대부도 맛집, 대부도 칼국수 맛집, 깐바지락 칼국수, 안산시 향토음식, 방아머리 맛집, 대부도 동동주 무료, 구봉도 해솔길, 구봉도 낙조전망대, 개미허리 아치교, 대부도 일몰, 대부도 해변 카페, 대부도 산책 코스" />
   <link rel="canonical" href="https://park883000-oss.github.io/" />
   <meta name="naver-site-verification" content="6641075b8c2e5c2e9d269f02498a1a661731cb17" />
   <meta property="og:type" content="website" />
@@ -139,6 +139,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "대부면집은 매주 화요일, 대부도손칼국수는 매주 수요일이 정기휴무입니다. 두 매장이 하루씩 교대로 쉬기 때문에 화요일에는 대부도손칼국수(10:00~19:40)가, 수요일에는 대부면집(09:00~19:00)이 문을 엽니다. 그래서 명절 당일 하루만 빼고 1년 364일 언제 오셔도 두 매장 중 한 곳에서는 바지락칼국수를 드실 수 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "구봉도 해솔길과 낙조전망대는 매장에서 얼마나 걸리나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "대부도손칼국수·대부면집에서 구봉도 해솔길 공영주차장(구봉도 신 주차장)까지 차로 약 8분(3.7km)이고 주차는 24시간 무료입니다. 주차장에서 소나무 숲길 → 개미허리 아치교 → 구봉도 낙조전망대(안산 12경 제2경, 조형물 '석양을 가슴에 담다')까지 왕복 1시간 20분~2시간이며 길이 평탄해 남녀노소 걷기 좋습니다. 12월 서해 일몰은 17:20경이므로 일몰 1시간 전에 도착하시면 좋고, 해솔길 산책 뒤 구봉도 해변가 오션뷰 카페에서 커피 한 잔을 즐기고 차로 8분 내려와 따뜻한 바지락칼국수·해물파전으로 마무리하는 나들이 코스를 권합니다."
             }
           }
         ]
@@ -881,6 +889,197 @@
       display: block;
     }
 
+    /* 주변 나들이 · 구봉도 해솔길 노을 코스 */
+    .course-box {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(120% 88% at 90% 4%, rgba(255, 170, 96, 0.30) 0%, rgba(255, 170, 96, 0) 60%),
+        linear-gradient(158deg, var(--surface) 0%, var(--accent-soft) 58%, var(--sea-soft) 100%);
+      border: 1.5px solid color-mix(in srgb, var(--accent) 30%, var(--border));
+      border-radius: var(--radius);
+      padding: 22px 18px 18px;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+      scroll-margin-top: 64px;
+    }
+
+    .course-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--surface);
+      border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--border));
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+
+    .course-title {
+      font-family: 'Hahmlet', serif;
+      font-size: clamp(19px, 4.6vw, 25px);
+      font-weight: 700;
+      line-height: 1.36;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+      margin: 10px 0 8px;
+    }
+
+    .course-title em {
+      font-style: normal;
+      color: var(--accent);
+      background: linear-gradient(transparent 62%, color-mix(in srgb, var(--accent) 26%, transparent) 62%);
+      padding: 0 2px;
+    }
+
+    .course-lead {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.62;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    .course-steps {
+      display: grid;
+      gap: 10px;
+      margin: 16px 0;
+    }
+
+    .course-step {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      background: color-mix(in srgb, var(--surface) 88%, transparent);
+      border: 1px solid color-mix(in srgb, var(--border) 85%, transparent);
+      border-radius: 14px;
+      padding: 12px 13px;
+    }
+
+    .step-no {
+      flex: 0 0 auto;
+      width: 34px;
+      height: 34px;
+      border-radius: 11px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14.5px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: #fff;
+      background: var(--sea);
+    }
+
+    .course-step:last-child .step-no {
+      background: var(--accent);
+    }
+
+    .course-step strong {
+      display: block;
+      font-size: 14.5px;
+      color: var(--ink);
+    }
+
+    .course-step p {
+      margin: 3px 0 0;
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    .course-facts {
+      display: grid;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      font-size: 13.5px;
+    }
+
+    .course-fact {
+      display: flex;
+      gap: 10px;
+      padding: 10px 13px;
+      border-bottom: 1px dashed var(--border);
+      line-height: 1.5;
+    }
+
+    .course-fact:last-child {
+      border-bottom: none;
+    }
+
+    .fact-label {
+      flex: 0 0 42px;
+      padding-top: 1px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .course-fact span:last-child {
+      flex: 1;
+      min-width: 0;
+      color: var(--ink);
+      word-break: keep-all;
+    }
+
+    .course-plans {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    @media (min-width: 680px) {
+      .course-plans {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .course-plan {
+      background: color-mix(in srgb, var(--surface) 92%, transparent);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 13px 14px;
+    }
+
+    .course-plan.dusk {
+      background: color-mix(in srgb, var(--accent-soft) 65%, var(--surface));
+    }
+
+    .course-plan h3 {
+      margin: 0 0 5px;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .course-plan p {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    .course-note {
+      margin: 14px 0 0;
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--ink-muted);
+      word-break: keep-all;
+    }
+
+    .jump-btn.sunset {
+      background: var(--sea-soft);
+      border-color: color-mix(in srgb, var(--sea) 34%, var(--border));
+      color: var(--sea);
+    }
+
     /* Map section */
     .map-card {
       background: var(--surface);
@@ -992,6 +1191,7 @@
         <span class="badge">🍶 동동주 무료 셀프 서비스</span>
         <span class="badge">🚗 대선로 79·81 넉넉한 주차</span>
         <span class="badge">🗓️ 명절 하루 빼고 1년 364일 영업</span>
+        <span class="badge">🌅 차로 8분 구봉도 해솔길 · 낙조전망대</span>
       </div>
     </header>
 
@@ -1030,6 +1230,7 @@
       <div class="jump-list">
         <a class="jump-btn primary" href="#sonkalguksu">대부도손칼국수 (20년 노포)</a>
         <a class="jump-btn" href="#myeonjip">대부면집 (자가제면)</a>
+        <a class="jump-btn sunset" href="#gubongdo">🌅 구봉도 해솔길 · 노을 코스</a>
         <a class="jump-btn" href="#video-reviews">📺 유튜브 리뷰 영상</a>
         <a class="jump-btn" href="#heritage">안산시 향토음식</a>
         <a class="jump-btn" href="#location-map">오시는 길 · 지도</a>
@@ -1073,6 +1274,65 @@
         </div>
       </div>
       <p class="compare-note" style="margin:14px 0 0;font-size:13.5px;color:var(--ink-muted);line-height:1.55;word-break:keep-all;">🥢 <strong style="color:var(--ink);">화요일엔 대부도손칼국수, 수요일엔 대부면집</strong>이 문을 열어요. 명절 당일 하루만 빼고 <strong style="color:var(--accent);">1년 364일</strong> 언제 오셔도 드실 수 있어요!</p>
+    </section>
+
+    <!-- 주변 나들이 · 구봉도 해솔길 노을 코스 -->
+    <section class="course-box" id="gubongdo" aria-label="구봉도 해솔길 산책과 서해 노을 코스">
+      <div class="course-head">
+        <span class="course-kicker">🚗 매장에서 차로 약 8분 · 3.7km</span>
+        <h2 class="course-title">칼국수 한 그릇 먹고, <em>구봉도 해솔길</em> 걷고, 서해 노을까지</h2>
+        <p class="course-lead">대부도손칼국수·대부면집에서 차로 약 8분이면 <strong>구봉도 해솔길 공영주차장(구봉도 신 주차장)</strong>입니다. 24시간 무료 주차라 차를 두고 바다 따라 걷기만 하면 되고, 12월이면 17:20경 서해로 지는 노을까지 한 번에 담을 수 있어요.</p>
+      </div>
+
+      <div class="course-steps">
+        <div class="course-step">
+          <span class="step-no">01</span>
+          <div>
+            <strong>소나무 숲길</strong>
+            <p>주차장에서 바다 쪽으로 이어지는 솔숲 길. 키 큰 소나무 사이로 걸어요.</p>
+          </div>
+        </div>
+        <div class="course-step">
+          <span class="step-no">02</span>
+          <div>
+            <strong>개미허리 아치교</strong>
+            <p>바다를 가로지르는 좁은 아치 다리. 해솔길의 상징 같은 자리예요.</p>
+          </div>
+        </div>
+        <div class="course-step">
+          <span class="step-no">03</span>
+          <div>
+            <strong>구봉도 낙조전망대</strong>
+            <p>안산 12경 제2경. 조형물 '석양을 가슴에 담다' 너머로 서해 노을이 통째로 펼쳐집니다.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-facts">
+        <div class="course-fact"><span class="fact-label">주차</span><span>구봉도 해솔길 공영주차장(구봉도 신 주차장) · <strong>24시간 무료</strong> · 매장에서 차로 약 8분(3.7km)</span></div>
+        <div class="course-fact"><span class="fact-label">산책</span><span>왕복 <strong>1시간 20분 ~ 2시간</strong> · 평탄한 길이라 남녀노소 걷기 좋아요</span></div>
+        <div class="course-fact"><span class="fact-label">노을</span><span>12월 서해 일몰은 <strong>17:20경</strong> · 일몰 1시간 전 도착을 권해요</span></div>
+        <div class="course-fact"><span class="fact-label">커피</span><span>해솔길 따라 바다를 보며 걷다가 <strong>구봉도 해변가 오션뷰 카페</strong>에서 한 잔</span></div>
+      </div>
+
+      <div class="course-plans">
+        <div class="course-plan">
+          <h3>☀️ 낮 코스</h3>
+          <p>점심에 칼국수·해물파전 → 차로 8분 해솔길 산책 → 해변 카페 커피와 함께 노을 → 다시 8분 내려와 마무리</p>
+        </div>
+        <div class="course-plan dusk">
+          <h3>🌇 저녁 코스</h3>
+          <p>15:00쯤 해솔길 산책 시작 → 17:20 낙조전망대에서 노을 → 18:00 차로 8분 내려와 따끈한 칼국수 한 그릇</p>
+        </div>
+      </div>
+
+      <p class="course-note">화요일엔 대부도손칼국수, 수요일엔 대부면집이 문을 열어요. 명절 당일 하루만 빼고 <strong>1년 364일</strong>이라, 노을 보고 내려오셔도 두 매장 중 한 곳은 불이 켜져 있습니다.</p>
+
+      <div class="actions">
+        <a class="btn sea" href="https://maps.google.com/?cid=3743098844290785732&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA">📍 구봉도 해솔길 주차장 지도</a>
+        <a class="btn primary" href="tel:032-886-3877">📞 대부도손칼국수 032-886-3877</a>
+        <a class="btn" href="tel:0507-1343-9477">📞 대부면집 0507-1343-9477</a>
+      </div>
     </section>
 
     <!-- Stores details -->
@@ -1348,6 +1608,12 @@
           <summary style="font-weight:700;color:var(--ink);">Q. 화요일·수요일에 방문하면 어디로 가야 하나요?</summary>
           <p style="margin:8px 0 0;color:var(--ink-muted);line-height:1.55;">
             대부면집은 <strong>매주 화요일</strong>, 대부도손칼국수는 <strong>매주 수요일</strong>이 정기휴무입니다. 두 매장이 하루씩 교대로 쉬기 때문에 <strong>화요일엔 대부도손칼국수(10:00~19:40), 수요일엔 대부면집(09:00~19:00)</strong>이 문을 엽니다. 명절 당일 하루만 빼고 <strong>1년 364일 언제 오셔도</strong> 두 매장 중 한 곳에서 맛있는 바지락칼국수를 드실 수 있어요.
+          </p>
+        </details>
+        <details style="background:var(--surface-soft);padding:13px 15px;border-radius:12px;font-size:14px;cursor:pointer;">
+          <summary style="font-weight:700;color:var(--ink);">Q. 구봉도 해솔길·낙조전망대는 매장에서 얼마나 걸리나요?</summary>
+          <p style="margin:8px 0 0;color:var(--ink-muted);line-height:1.55;">
+            차로 <strong>약 8분(3.7km)</strong>입니다. <strong>구봉도 해솔길 공영주차장(구봉도 신 주차장)</strong>이 24시간 무료이고, 주차장에서 소나무 숲길 → 개미허리 아치교 → <strong>구봉도 낙조전망대</strong>까지 왕복 1시간 20분~2시간이면 다녀오실 수 있어요. 길이 평탄해 아이·어르신과 함께 걷기 좋고, 12월 일몰은 17:20경이라 일몰 1시간 전에 도착하시면 노을을 넉넉히 보실 수 있습니다. 산책 뒤 해변가 오션뷰 카페에서 커피 한 잔, 내려와서 뜨끈한 칼국수까지 즐기시면 하루 코스가 완성돼요.
           </p>
         </details>
       </div>
