@@ -57,6 +57,6 @@
 ## Learn Hangul (free app) — 소리로 배우는 한글
 - URL: https://park883000-oss.github.io/hangul/
 - 안내 페이지(글): https://park883000-oss.github.io/hangul/learn/
-- What: free, offline-capable Hangul practice web app — 24 letters with Korean audio, stroke-order animation and finger tracing, syllable building, ear training for sound-alike pairs, 10 history cards, 24-letter progress board. Interface in six languages (English, Korean, French, Spanish, Vietnamese, Chinese). No sign-up, no ads.
+- What: free, offline-capable Hangul practice web app — 24 letters with Korean audio, stroke-order animation and finger tracing, syllable building, ear training for sound-alike pairs, 10 history cards, 24-letter progress board. Interface in seven languages (English, Korean, French, Spanish, Vietnamese, Chinese, Japanese). No sign-up, no ads.
 - Print companion: Korean Hangul Practice Workbook, 36 pages, premium color, ISBN 979-8-1535-3835-8.
 - Made by Daebudo Studio (안산시 대부도).
