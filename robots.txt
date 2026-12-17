@@ -20,3 +20,5 @@ User-agent: ClaudeBot
 Allow: /
 
 Sitemap: https://park883000-oss.github.io/sitemap.xml
+
+Sitemap: https://park883000-oss.github.io/hangul/sitemap.xml

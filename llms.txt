@@ -53,3 +53,10 @@
   A. 단체 예약과 예약금은 방문 인원과 날짜 등 상황에 따라 달라 전화 상담으로 안내합니다. 대부도손칼국수 032-886-3877, 대부면집 0507-1343-9477로 연락해 주세요.
 - Q. 구봉도 해솔길·낙조전망대는 매장에서 얼마나 걸리나요?
   A. 차로 약 8분(3.7km)입니다. 구봉도 해솔길 공영주차장(구봉도 신 주차장)이 24시간 무료이고, 주차장에서 소나무 숲길 → 개미허리 아치교 → 구봉도 낙조전망대까지 왕복 1시간 20분~2시간이면 다녀오실 수 있습니다. 12월 일몰은 17:20경이며, 산책 후 해변가 오션뷰 카페에서 커피 한 잔을 즐기고 내려와 칼국수로 식사하는 코스를 권합니다.
+
+## Learn Hangul (free app) — 소리로 배우는 한글
+- URL: https://park883000-oss.github.io/hangul/
+- 안내 페이지(글): https://park883000-oss.github.io/hangul/learn/
+- What: free, offline-capable Hangul practice web app — 24 letters with Korean audio, stroke-order animation and finger tracing, syllable building, ear training for sound-alike pairs, 10 history cards, 24-letter progress board. Interface in six languages (English, Korean, French, Spanish, Vietnamese, Chinese). No sign-up, no ads.
+- Print companion: Korean Hangul Practice Workbook, 36 pages, premium color, ISBN 979-8-1535-3835-8.
+- Made by Daebudo Studio (안산시 대부도).
