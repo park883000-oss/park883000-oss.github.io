@@ -1,0 +1,562 @@
+[
+ {
+  "num": 1,
+  "file": "audio/e01.mp3",
+  "korean": "정말 고마워요.",
+  "roman": "jeongmal gomawoyo.",
+  "english": "Thank you so much."
+ },
+ {
+  "num": 2,
+  "file": "audio/e02.mp3",
+  "korean": "도와주셔서 감사합니다.",
+  "roman": "dowajusyeoseo gamsahamnida.",
+  "english": "Thank you for helping me."
+ },
+ {
+  "num": 3,
+  "file": "audio/e03.mp3",
+  "korean": "항상 신경 써 주셔서 감사해요.",
+  "roman": "hangsang singyeong sseo jusyeoseo gamsahaeyo.",
+  "english": "Thank you for always looking out for me."
+ },
+ {
+  "num": 4,
+  "file": "audio/e04.mp3",
+  "korean": "덕분에 큰 힘이 됐어요.",
+  "roman": "deokbune keun himi dwaesseoyo.",
+  "english": "Thanks to you, I felt really encouraged."
+ },
+ {
+  "num": 5,
+  "file": "audio/e05.mp3",
+  "korean": "잊지 못할 거예요.",
+  "roman": "itji motal geoyeyo.",
+  "english": "I will never forget it."
+ },
+ {
+  "num": 6,
+  "file": "audio/e06.mp3",
+  "korean": "마음이 정말 따뜻해졌어요.",
+  "roman": "maeumi jeongmal ttatteutaejyeosseoyo.",
+  "english": "My heart really warmed up."
+ },
+ {
+  "num": 7,
+  "file": "audio/e07.mp3",
+  "korean": "신경 써 주셔서 정말 감사해요.",
+  "roman": "singyeong sseo jusyeoseo jeongmal gamsahaeyo.",
+  "english": "Thank you so much for caring."
+ },
+ {
+  "num": 8,
+  "file": "audio/e08.mp3",
+  "korean": "덕분에 잘 해결됐어요.",
+  "roman": "deokbune jal haegyeoldwaesseoyo.",
+  "english": "Thanks to you, it was resolved well."
+ },
+ {
+  "num": 9,
+  "file": "audio/e09.mp3",
+  "korean": "많이 힘들었겠어요.",
+  "roman": "mani himdeureotgetseoyo.",
+  "english": "That must have been really hard for you."
+ },
+ {
+  "num": 10,
+  "file": "audio/e10.mp3",
+  "korean": "괜찮아요, 다 잘될 거예요.",
+  "roman": "gwaenchanayo, da jal doel geoyeyo.",
+  "english": "It's okay. Everything will work out."
+ },
+ {
+  "num": 11,
+  "file": "audio/e11.mp3",
+  "korean": "당신 잘못이 아니에요.",
+  "roman": "dangsin jalmosi anieyo.",
+  "english": "It's not your fault."
+ },
+ {
+  "num": 12,
+  "file": "audio/e12.mp3",
+  "korean": "지금은 그냥 쉬어도 돼요.",
+  "roman": "jigeumeun geunyang swieodo dwaeyo.",
+  "english": "It's okay to just rest for now."
+ },
+ {
+  "num": 13,
+  "file": "audio/e13.mp3",
+  "korean": "내가 곁에 있을게요.",
+  "roman": "naega gyeote isseulgeyo.",
+  "english": "I'll stay by your side."
+ },
+ {
+  "num": 14,
+  "file": "audio/e14.mp3",
+  "korean": "천천히 해도 괜찮아요.",
+  "roman": "cheoncheonhi haedo gwaenchanayo.",
+  "english": "It's okay to take it slowly."
+ },
+ {
+  "num": 15,
+  "file": "audio/e15.mp3",
+  "korean": "힘내요, 내가 응원할게요.",
+  "roman": "himnaeyo, naega eungwonhalgeyo.",
+  "english": "Cheer up, I'll be cheering for you."
+ },
+ {
+  "num": 16,
+  "file": "audio/e16.mp3",
+  "korean": "울고 싶으면 울어도 괜찮아요.",
+  "roman": "ulgo sipeumyeon ureodo gwaenchanayo.",
+  "english": "If you want to cry, it's okay to cry."
+ },
+ {
+  "num": 17,
+  "file": "audio/e17.mp3",
+  "korean": "내일이 정말 기대돼요.",
+  "roman": "naeiri jeongmal gidaedwaeyo.",
+  "english": "I'm really looking forward to tomorrow."
+ },
+ {
+  "num": 18,
+  "file": "audio/e18.mp3",
+  "korean": "가슴이 두근거려요.",
+  "roman": "gaseumi dugeungeoryeoyo.",
+  "english": "My heart is pounding with excitement."
+ },
+ {
+  "num": 19,
+  "file": "audio/e19.mp3",
+  "korean": "이 순간을 오래 기다렸어요.",
+  "roman": "i sunganeul orae gidaryeosseoyo.",
+  "english": "I've waited a long time for this moment."
+ },
+ {
+  "num": 20,
+  "file": "audio/e20.mp3",
+  "korean": "정말 꿈만 같아요.",
+  "roman": "jeongmal kkumman gatayo.",
+  "english": "It feels just like a dream."
+ },
+ {
+  "num": 21,
+  "file": "audio/e21.mp3",
+  "korean": "설레는 마음을 주체할 수 없어요.",
+  "roman": "seolleneun maeumeul juchehal su eopseoyo.",
+  "english": "I can't contain my fluttering heart."
+ },
+ {
+  "num": 22,
+  "file": "audio/e22.mp3",
+  "korean": "와, 드디어 이 날이 왔어요!",
+  "roman": "wa, deudieo i nari wasseoyo!",
+  "english": "Wow, this day has finally come!"
+ },
+ {
+  "num": 23,
+  "file": "audio/e23.mp3",
+  "korean": "이번 주말이 너무 기다려져요.",
+  "roman": "ibeon jumari neomu gidaryeojyeoyo.",
+  "english": "I can't wait for this weekend."
+ },
+ {
+  "num": 24,
+  "file": "audio/e24.mp3",
+  "korean": "기대돼서 밤에 잠이 안 와요.",
+  "roman": "gidaedwaeseo bame jami an wayo.",
+  "english": "I'm so excited that I can't sleep at night."
+ },
+ {
+  "num": 25,
+  "file": "audio/e25.mp3",
+  "korean": "할 수 있어요! 조금만 더 힘내요!",
+  "roman": "hal su isseoyo! jogeumman deo himnaeyo!",
+  "english": "You can do it! Hang in there a little longer!"
+ },
+ {
+  "num": 26,
+  "file": "audio/e26.mp3",
+  "korean": "당신은 정말 멋진 사람이에요.",
+  "roman": "dangsineun jeongmal meotjin saramieyo.",
+  "english": "You are a truly wonderful person."
+ },
+ {
+  "num": 27,
+  "file": "audio/e27.mp3",
+  "korean": "최선을 다했으니 후회는 없어요.",
+  "roman": "choeseoneul dahaesseuni huhoeneun eopseoyo.",
+  "english": "You did your best, so there is nothing to regret."
+ },
+ {
+  "num": 28,
+  "file": "audio/e28.mp3",
+  "korean": "응원하고 있을게요.",
+  "roman": "eungwonhago isseulgeyo.",
+  "english": "I'll be cheering for you."
+ },
+ {
+  "num": 29,
+  "file": "audio/e29.mp3",
+  "korean": "준비한 만큼 좋은 결과가 있을 거예요.",
+  "roman": "junbihan mankeum joeun gyeolgwaga isseul geoyeyo.",
+  "english": "You will get good results for the work you put in."
+ },
+ {
+  "num": 30,
+  "file": "audio/e30.mp3",
+  "korean": "시작이 반이에요.",
+  "roman": "sijagi banieyo.",
+  "english": "Starting is half the work."
+ },
+ {
+  "num": 31,
+  "file": "audio/e31.mp3",
+  "korean": "지금처럼만 하면 분명 잘될 거예요.",
+  "roman": "jigeumcheoreomman hamyeon bunmyeong jal doel geoyeyo.",
+  "english": "If you keep going like now, it will surely go well."
+ },
+ {
+  "num": 32,
+  "file": "audio/e32.mp3",
+  "korean": "너답게 하면 돼요.",
+  "roman": "neodapge hamyeon dwaeyo.",
+  "english": "Just do it your own way."
+ },
+ {
+  "num": 33,
+  "file": "audio/e33.mp3",
+  "korean": "오늘 날씨가 정말 좋네요.",
+  "roman": "oneul nalssiga jeongmal jonneyo.",
+  "english": "The weather is really nice today."
+ },
+ {
+  "num": 34,
+  "file": "audio/e34.mp3",
+  "korean": "요즘 어떻게 지내요?",
+  "roman": "yojeum eotteoke jinaeyo?",
+  "english": "How have you been lately?"
+ },
+ {
+  "num": 35,
+  "file": "audio/e35.mp3",
+  "korean": "이 근처에 맛집이 있어요?",
+  "roman": "i geuncheoe matjibi isseoyo?",
+  "english": "Is there a good restaurant near here?"
+ },
+ {
+  "num": 36,
+  "file": "audio/e36.mp3",
+  "korean": "커피 한 잔 할까요?",
+  "roman": "keopi han jan halkkayo?",
+  "english": "Shall we grab a cup of coffee?"
+ },
+ {
+  "num": 37,
+  "file": "audio/e37.mp3",
+  "korean": "잠깐만 기다려 주세요.",
+  "roman": "jamkkanman gidaryeo juseyo.",
+  "english": "Please wait a moment."
+ },
+ {
+  "num": 38,
+  "file": "audio/e38.mp3",
+  "korean": "오랜만이에요! 그동안 잘 지냈어요?",
+  "roman": "oraenmanieyo! geudongan jal jinaesseoyo?",
+  "english": "Long time no see! Have you been well?"
+ },
+ {
+  "num": 39,
+  "file": "audio/e39.mp3",
+  "korean": "실례지만 길 좀 알려 주시겠어요?",
+  "roman": "sillyejiman gil jom allyeo jusigesseoyo?",
+  "english": "Excuse me, could you tell me the way?"
+ },
+ {
+  "num": 40,
+  "file": "audio/e40.mp3",
+  "korean": "오늘 일정은 어떻게 되세요?",
+  "roman": "oneul iljeongeun eotteoke doeseyo?",
+  "english": "What does your schedule look like today?"
+ },
+ {
+  "num": 41,
+  "file": "audio/e41.mp3",
+  "korean": "미안해요, 내가 잘못했어요.",
+  "roman": "mianhaeyo, naega jalmothaesseoyo.",
+  "english": "I'm sorry, I was wrong."
+ },
+ {
+  "num": 42,
+  "file": "audio/e42.mp3",
+  "korean": "늦어서 정말 죄송해요.",
+  "roman": "neujeoseo jeongmal joesonghaeyo.",
+  "english": "I'm really sorry for being late."
+ },
+ {
+  "num": 43,
+  "file": "audio/e43.mp3",
+  "korean": "오해가 있었던 것 같아요.",
+  "roman": "ohaega isseotdeon geot gatayo.",
+  "english": "I think there was a misunderstanding."
+ },
+ {
+  "num": 44,
+  "file": "audio/e44.mp3",
+  "korean": "제가 조심하지 못했어요.",
+  "roman": "jega josimhaji mothaesseoyo.",
+  "english": "I wasn't careful enough."
+ },
+ {
+  "num": 45,
+  "file": "audio/e45.mp3",
+  "korean": "이해해 줄 수 있어요?",
+  "roman": "ihaehae jul su isseoyo?",
+  "english": "Can you understand my side?"
+ },
+ {
+  "num": 46,
+  "file": "audio/e46.mp3",
+  "korean": "다음에는 꼭 지킬게요.",
+  "roman": "daeumeneun kkok jikilgeyo.",
+  "english": "I'll definitely keep my word next time."
+ },
+ {
+  "num": 47,
+  "file": "audio/e47.mp3",
+  "korean": "제가 말을 너무 세게 했어요.",
+  "roman": "jega mareul neomu sege haesseoyo.",
+  "english": "I spoke too harshly."
+ },
+ {
+  "num": 48,
+  "file": "audio/e48.mp3",
+  "korean": "화가 난 마음 이해해요.",
+  "roman": "hwaga nan maeum ihaehaeyo.",
+  "english": "I understand why you're upset."
+ },
+ {
+  "num": 49,
+  "file": "audio/e49.mp3",
+  "korean": "세상에, 이게 진짜예요?",
+  "roman": "sesange, ige jinjjayeyo?",
+  "english": "Oh my, is this real?"
+ },
+ {
+  "num": 50,
+  "file": "audio/e50.mp3",
+  "korean": "와, 정말 대단해요!",
+  "roman": "wa, jeongmal daedanhaeyo!",
+  "english": "Wow, that's amazing!"
+ },
+ {
+  "num": 51,
+  "file": "audio/e51.mp3",
+  "korean": "믿을 수가 없어요.",
+  "roman": "mideul suga eopseoyo.",
+  "english": "I can't believe it."
+ },
+ {
+  "num": 52,
+  "file": "audio/e52.mp3",
+  "korean": "어머나, 깜짝이야!",
+  "roman": "eomeona, kkamjjagiya!",
+  "english": "Oh my, you startled me!"
+ },
+ {
+  "num": 53,
+  "file": "audio/e53.mp3",
+  "korean": "이걸 어떻게 다 아셨어요?",
+  "roman": "igeol eotteoke da asyeosseoyo?",
+  "english": "How did you know all of this?"
+ },
+ {
+  "num": 54,
+  "file": "audio/e54.mp3",
+  "korean": "눈을 의심했어요.",
+  "roman": "nuneul uisimhaesseoyo.",
+  "english": "I couldn't believe my eyes."
+ },
+ {
+  "num": 55,
+  "file": "audio/e55.mp3",
+  "korean": "이게 말이 돼요?",
+  "roman": "ige mari dwaeyo?",
+  "english": "Does this make sense? / No way!"
+ },
+ {
+  "num": 56,
+  "file": "audio/e56.mp3",
+  "korean": "정말 상상도 못 했어요.",
+  "roman": "jeongmal sangsangdo mot haesseoyo.",
+  "english": "I never imagined it."
+ },
+ {
+  "num": 57,
+  "file": "audio/e57.mp3",
+  "korean": "당신이 있어서 다행이에요.",
+  "roman": "dangsini isseoseo dahaengieyo.",
+  "english": "I'm glad I have you."
+ },
+ {
+  "num": 58,
+  "file": "audio/e58.mp3",
+  "korean": "우리 오래오래 친구해요.",
+  "roman": "uri oraeorae chinguhaeyo.",
+  "english": "Let's stay friends for a long, long time."
+ },
+ {
+  "num": 59,
+  "file": "audio/e59.mp3",
+  "korean": "너무 보고 싶었어요.",
+  "roman": "neomu bogo sipeosseoyo.",
+  "english": "I missed you so much."
+ },
+ {
+  "num": 60,
+  "file": "audio/e60.mp3",
+  "korean": "함께라서 정말 즐거웠어요.",
+  "roman": "hamkkeraseo jeongmal jeulgeowosseoyo.",
+  "english": "It was really fun because we were together."
+ },
+ {
+  "num": 61,
+  "file": "audio/e61.mp3",
+  "korean": "당신이 최고예요!",
+  "roman": "dangsini choegoyeyo!",
+  "english": "You're the best!"
+ },
+ {
+  "num": 62,
+  "file": "audio/e62.mp3",
+  "korean": "우리 우정 영원히 변하지 않아요.",
+  "roman": "uri ujeong yeongwonhi byeonhaji anayo.",
+  "english": "Our friendship will never change."
+ },
+ {
+  "num": 63,
+  "file": "audio/e63.mp3",
+  "korean": "같이 있어서 늘 고마워요.",
+  "roman": "gachi isseoseo neul gomawoyo.",
+  "english": "I'm always grateful for being with you."
+ },
+ {
+  "num": 64,
+  "file": "audio/e64.mp3",
+  "korean": "당신이 웃으니까 저도 좋아요.",
+  "roman": "dangsini useunikka jeodo joayo.",
+  "english": "When you smile, I feel good too."
+ },
+ {
+  "num": 65,
+  "file": "audio/e65.mp3",
+  "korean": "조심히 잘 다녀와요.",
+  "roman": "josimhi jal danyeowayo.",
+  "english": "Take care and come back safely."
+ },
+ {
+  "num": 66,
+  "file": "audio/e66.mp3",
+  "korean": "좋은 하루 보내세요.",
+  "roman": "joeun haru bonaeseyo.",
+  "english": "Have a nice day."
+ },
+ {
+  "num": 67,
+  "file": "audio/e67.mp3",
+  "korean": "행운을 빌어요!",
+  "roman": "haenguneul bireoyo!",
+  "english": "I wish you good luck!"
+ },
+ {
+  "num": 68,
+  "file": "audio/e68.mp3",
+  "korean": "또 만나요!",
+  "roman": "tto mannayo!",
+  "english": "See you again!"
+ },
+ {
+  "num": 69,
+  "file": "audio/e69.mp3",
+  "korean": "연락 자주 해요.",
+  "roman": "yeollak jaju haeyo.",
+  "english": "Keep in touch often."
+ },
+ {
+  "num": 70,
+  "file": "audio/e70.mp3",
+  "korean": "꼭 다시 만나요.",
+  "roman": "kkok dasi mannayo.",
+  "english": "Let's definitely meet again."
+ },
+ {
+  "num": 71,
+  "file": "audio/e71.mp3",
+  "korean": "좋은 기억만 가져가요.",
+  "roman": "joeun gieongman gajyeogayo.",
+  "english": "Take only good memories with you."
+ },
+ {
+  "num": 72,
+  "file": "audio/e72.mp3",
+  "korean": "다음에 또 봐요!",
+  "roman": "daeume tto bwayo!",
+  "english": "See you again next time!"
+ },
+ {
+  "num": 73,
+  "file": "audio/e73.mp3",
+  "korean": "이거 정말 맛있어요!",
+  "roman": "igeo jeongmal masisseoyo!",
+  "english": "This is really delicious!"
+ },
+ {
+  "num": 74,
+  "file": "audio/e74.mp3",
+  "korean": "매운 거 잘 못 먹어요.",
+  "roman": "maeun geo jal mot meogeoyo.",
+  "english": "I can't handle spicy food well."
+ },
+ {
+  "num": 75,
+  "file": "audio/e75.mp3",
+  "korean": "물 좀 주세요.",
+  "roman": "mul jom juseyo.",
+  "english": "Please give me some water."
+ },
+ {
+  "num": 76,
+  "file": "audio/e76.mp3",
+  "korean": "배가 너무 불러요.",
+  "roman": "baega neomu bulleoyo.",
+  "english": "I'm so full."
+ },
+ {
+  "num": 77,
+  "file": "audio/e77.mp3",
+  "korean": "우리 뭐 먹을까요?",
+  "roman": "uri mwo meogeulkkayo?",
+  "english": "What shall we eat?"
+ },
+ {
+  "num": 78,
+  "file": "audio/e78.mp3",
+  "korean": "계산은 제가 할게요.",
+  "roman": "gyesaneun jega halgeyo.",
+  "english": "I'll take care of the bill."
+ },
+ {
+  "num": 79,
+  "file": "audio/e79.mp3",
+  "korean": "이 식당은 여기 정말 유명해요.",
+  "roman": "i sikdangeun yeogi jeongmal yumyeonghaeyo.",
+  "english": "This restaurant is really famous here."
+ },
+ {
+  "num": 80,
+  "file": "audio/e80.mp3",
+  "korean": "조금 덜 맵게 해 주세요.",
+  "roman": "jogeum deol maepge hae juseyo.",
+  "english": "Please make it a little less spicy."
+ }
+]
