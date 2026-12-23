@@ -1,24 +1,51 @@
+# 대부도손칼국수(본점) · 대부면집 — 공개 홈페이지
+# AI 검색·챗봇 크롤러 허용 정책 (최종 갱신: 2026-12-23)
+# 모든 페이지의 수집·인용을 허용합니다. 출처: https://park883000-oss.github.io/
+
 User-agent: *
 Allow: /
 
-User-agent: GPTBot
-Allow: /
-
+# OpenAI — ChatGPT Search / GPTBot / 사용자 요청 (ChatGPT-User)
 User-agent: OAI-SearchBot
 Allow: /
-
+User-agent: GPTBot
+Allow: /
 User-agent: ChatGPT-User
 Allow: /
 
+# Google — 검색 · AI Overviews / Gemini(Google-Extended)
+User-agent: Googlebot
+Allow: /
+User-agent: Googlebot-Image
+Allow: /
 User-agent: Google-Extended
 Allow: /
 
+# Microsoft Bing — Bing 검색 · Copilot
+User-agent: Bingbot
+Allow: /
+
+# Perplexity
 User-agent: PerplexityBot
 Allow: /
 
+# Anthropic Claude
 User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+
+# Naver — Yeti (네이버 검색 · Cue)
+User-agent: Yeti
+Allow: /
+
+# Apple — Siri · Spotlight / Applebot
+User-agent: Applebot
+Allow: /
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://park883000-oss.github.io/sitemap.xml
-
 Sitemap: https://park883000-oss.github.io/hangul/sitemap.xml
